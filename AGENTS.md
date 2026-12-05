@@ -1,4 +1,4 @@
-# Monexo Development Guide
+# Development Guide
 
 ## Entry Point
 
